@@ -1,0 +1,25 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #111;
+    color: white;
+    text-align: center;
+}
+
+h1 {
+    color: #ffcc00;
+}
+
+ol {
+    list-style-position: inside;
+    padding: 0;
+}
+
+li {
+    margin: 20px 0;
+}
+
+img {
+    width: 200px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px #000;
+}
